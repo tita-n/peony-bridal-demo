@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { nav, site } from "@/lib/site";
+import Wordmark from "./Wordmark";
 import { CloseIcon, MenuIcon } from "./icons";
 
 export default function SiteHeader() {
@@ -41,14 +41,7 @@ export default function SiteHeader() {
           onClick={() => setOpen(false)}
           className="relative block shrink-0"
         >
-          <Image
-            src="/images/logo.png"
-            alt="Peony Bridal Boutique"
-            width={318}
-            height={43}
-            priority
-            className="h-7 w-auto md:h-8"
-          />
+          <Wordmark />
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-7 lg:flex xl:gap-9">

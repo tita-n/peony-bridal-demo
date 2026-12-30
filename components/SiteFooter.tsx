@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { nav, site, whatsappLink } from "@/lib/site";
+import Wordmark from "./Wordmark";
 import { FacebookIcon, InstagramIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from "./icons";
 
 export default function SiteFooter() {
@@ -11,13 +11,7 @@ export default function SiteFooter() {
       <div className="mx-auto max-w-[88rem] px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <Image
-              src="/images/logo.png"
-              alt="Peony Bridal Boutique"
-              width={318}
-              height={43}
-              className="h-9 w-auto"
-            />
+            <Wordmark />
             <p className="mt-6 max-w-sm font-serif text-2xl leading-snug text-ivory/90">
               Wedding dresses, veils and bridal accessories in Ikoyi, Lagos.
             </p>
