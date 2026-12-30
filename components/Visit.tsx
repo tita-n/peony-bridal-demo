@@ -29,7 +29,7 @@ export default function Visit() {
 
         <div className="mt-14 grid gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Details */}
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <div className="grid gap-px overflow-hidden border border-sand bg-sand sm:grid-cols-2 lg:grid-cols-1">
               {/* Address */}
               <Reveal className="bg-ivory">
@@ -120,7 +120,7 @@ export default function Visit() {
               <Reveal delay={240} className="bg-ivory">
                 <div className="flex h-full gap-5 p-7">
                   <CalendarIcon className="mt-1 h-6 w-6 shrink-0 text-gold-deep" />
-                  <div className="w-full">
+                  <div className="min-w-0 w-full">
                     <h3 className="text-[11px] font-medium uppercase tracking-[0.26em] text-muted">Book &amp; follow</h3>
                     <ul className="mt-3 space-y-2.5 text-cocoa">
                       <li>
@@ -141,7 +141,7 @@ export default function Visit() {
                         </a>
                       </li>
                     </ul>
-                    <div className="mt-5 flex items-center gap-3">
+                    <div className="mt-5 flex flex-wrap items-center gap-3">
                       <a
                         href={site.instagram}
                         target="_blank"
@@ -160,8 +160,10 @@ export default function Visit() {
                       >
                         <FacebookIcon className="h-4.5 w-4.5" />
                       </a>
-                      <span className="text-xs uppercase tracking-[0.16em] text-muted">@peonybridalboutique</span>
                     </div>
+                    <p className="mt-3 break-all text-xs uppercase tracking-[0.16em] text-muted">
+                      @peonybridalboutique
+                    </p>
                   </div>
                 </div>
               </Reveal>
@@ -169,7 +171,7 @@ export default function Visit() {
           </div>
 
           {/* Map */}
-          <Reveal delay={120} className="lg:col-span-7">
+          <Reveal delay={120} className="min-w-0 lg:col-span-7">
             <div className="relative h-full min-h-[22rem] overflow-hidden border border-sand bg-cream">
               <iframe
                 title="Google Map showing Ikoyi, Lagos, Nigeria — the area where Peony Bridal Boutique is located"

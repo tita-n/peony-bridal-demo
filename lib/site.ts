@@ -25,7 +25,7 @@ export const site = {
   mapsSearch:
     "https://www.google.com/maps/search/?api=1&query=Peony+Bridal+Boutique+Ikoyi+Lagos",
   mapsEmbed:
-    "https://www.google.com/maps?q=Ikoyi%2C+Lagos%2C+Nigeria&z=13&hl=en&output=embed",
+    "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sIkoyi,+Lagos,+Nigeria!6i13!3m1!1sen!5m1!1sen",
   hours: [
     { days: "Monday – Saturday", time: "By appointment only" },
     { days: "Sunday", time: "Closed" },
